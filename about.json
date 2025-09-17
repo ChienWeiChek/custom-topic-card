@@ -1,8 +1,6 @@
 {
-  "about_url": "https://meta.discourse.org/t/discourse-topic-cards/296048",
-  "license_url": "https://github.com/discourse/discourse-topic-cards/blob/main/LICENSE",
-  "assets": {},
-  "name": "Topic Cards",
+  "author": "Jensen",
+  "name": "Custom Topic Cards",
   "component": true,
   "modifiers": {
     "topic_thumbnail_sizes": [
