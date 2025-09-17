@@ -54,7 +54,7 @@ export default apiInitializer("1.39.0", (api) => {
       columns.add(
         "tags-mobile",
         { item: TopicTagsMobile },
-        { before: "thumbnail" }
+        { before: "topic" }
       );
     }
 
